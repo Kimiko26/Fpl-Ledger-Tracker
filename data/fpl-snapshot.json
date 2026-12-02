@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T14:50:35.498Z",
+  "generatedAt": "2026-12-02T12:56:30.338Z",
   "leagueId": "1459370",
   "leagueName": "Kabanana Season 4 - 2026/27",
-  "currentEventId": 12,
-  "currentMonth": "Nov",
+  "currentEventId": 13,
+  "currentMonth": "Dec",
   "gwMonthMap": {
     "1": "Aug",
     "2": "Aug",
@@ -49,7 +49,7 @@
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/3013611/fbbb1918-fea4-423b-a4d3-45dcdb985a55.png",
       "entry": 3360020,
       "entry_name": "PlatynysMafia #Z94H",
-      "event_total": 48,
+      "event_total": 0,
       "last_rank": 1,
       "player_name": "Pavel Laton",
       "rank": 1,
@@ -60,8 +60,8 @@
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6526405/81affdb3-26d1-486f-a79e-69e3a67f8c72.png",
       "entry": 6679148,
       "entry_name": "kk2#RYC6",
-      "event_total": 53,
-      "last_rank": 3,
+      "event_total": 0,
+      "last_rank": 2,
       "player_name": "brian lutaaya",
       "rank": 2,
       "rank_sort": 2,
@@ -71,8 +71,8 @@
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/804897/919596ff-e9b9-4132-8475-6117c21111a6.png",
       "entry": 804897,
       "entry_name": "Kingdom Animalia",
-      "event_total": 36,
-      "last_rank": 2,
+      "event_total": 0,
+      "last_rank": 3,
       "player_name": "K R",
       "rank": 3,
       "rank_sort": 3,
@@ -82,7 +82,7 @@
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6826187/e3bdd078-753b-44b4-b813-1a13dd999217.png",
       "entry": 2818022,
       "entry_name": "ABCDE  FC",
-      "event_total": 42,
+      "event_total": 0,
       "last_rank": 4,
       "player_name": "Za ke",
       "rank": 4,
@@ -93,18 +93,18 @@
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/228783/51496858-c1d9-4897-be60-67b548146647.png",
       "entry": 228783,
       "entry_name": "666",
-      "event_total": 48,
-      "last_rank": 7,
+      "event_total": 8,
+      "last_rank": 5,
       "player_name": "Stefan Jovanovic",
       "rank": 5,
       "rank_sort": 5,
-      "total": 671
+      "total": 679
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/5514559/9b2c6eca-7613-4e16-9ca9-c3624d0ffef0.png",
       "entry": 4662332,
       "entry_name": "D'Nevile Wears Prada",
-      "event_total": 46,
+      "event_total": 0,
       "last_rank": 6,
       "player_name": "Stefan Kōji",
       "rank": 6,
@@ -115,41 +115,41 @@
       "club_badge_src": null,
       "entry": 4021691,
       "entry_name": "Jeff256#GWHU",
-      "event_total": 42,
-      "last_rank": 5,
+      "event_total": 0,
+      "last_rank": 7,
       "player_name": "Mugume Jephason",
       "rank": 7,
       "rank_sort": 7,
       "total": 669
     },
     {
-      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6738254/52be225c-6119-41d0-bdbe-ea3bdf0758f2.png",
-      "entry": 6738254,
-      "entry_name": "A’mad World",
-      "event_total": 36,
-      "last_rank": 8,
-      "player_name": "Francis Drasta",
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/5012967/578e1448-c40b-40d2-87c7-c9bf81611b13.png",
+      "entry": 6594959,
+      "entry_name": "kigozi #9LVB",
+      "event_total": 8,
+      "last_rank": 9,
+      "player_name": "KIGOZI FRANK",
       "rank": 8,
       "rank_sort": 8,
       "total": 625
     },
     {
-      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/5012967/578e1448-c40b-40d2-87c7-c9bf81611b13.png",
-      "entry": 6594959,
-      "entry_name": "kigozi #9LVB",
-      "event_total": 49,
-      "last_rank": 9,
-      "player_name": "KIGOZI FRANK",
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6738254/52be225c-6119-41d0-bdbe-ea3bdf0758f2.png",
+      "entry": 6738254,
+      "entry_name": "A’mad World",
+      "event_total": 0,
+      "last_rank": 8,
+      "player_name": "Francis Drasta",
       "rank": 9,
       "rank_sort": 9,
-      "total": 617
+      "total": 625
     },
     {
       "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6629671/70226134-e22c-4a50-9f84-f4abce791367.png",
       "entry": 6629671,
       "entry_name": "Felicity#28QY",
-      "event_total": 49,
-      "last_rank": 11,
+      "event_total": 0,
+      "last_rank": 10,
       "player_name": "Denis Indani",
       "rank": 10,
       "rank_sort": 10,
@@ -159,8 +159,8 @@
       "club_badge_src": null,
       "entry": 7971410,
       "entry_name": "OldGlen #GAT4",
-      "event_total": 37,
-      "last_rank": 10,
+      "event_total": 0,
+      "last_rank": 11,
       "player_name": "Ivan Milenkovic",
       "rank": 11,
       "rank_sort": 11,
@@ -170,8 +170,8 @@
       "club_badge_src": null,
       "entry": 6762882,
       "entry_name": "6XCORE�",
-      "event_total": 62,
-      "last_rank": 13,
+      "event_total": 0,
+      "last_rank": 12,
       "player_name": "Musa Abdulmajid",
       "rank": 12,
       "rank_sort": 12,
@@ -181,8 +181,8 @@
       "club_badge_src": null,
       "entry": 784126,
       "entry_name": "Masaka city#Q484",
-      "event_total": 43,
-      "last_rank": 12,
+      "event_total": 0,
+      "last_rank": 13,
       "player_name": "Nasasira Emmanuel",
       "rank": 13,
       "rank_sort": 13,
@@ -192,18 +192,18 @@
       "club_badge_src": null,
       "entry": 6561110,
       "entry_name": "muruD7WK",
-      "event_total": 49,
+      "event_total": 3,
       "last_rank": 14,
       "player_name": "Arichia Fura",
       "rank": 14,
       "rank_sort": 14,
-      "total": 586
+      "total": 589
     },
     {
       "club_badge_src": null,
       "entry": 3391361,
       "entry_name": "Samskara#CQFU",
-      "event_total": 43,
+      "event_total": 0,
       "last_rank": 15,
       "player_name": "Eric Ssekamwa",
       "rank": 15,
@@ -214,8 +214,8 @@
       "club_badge_src": null,
       "entry": 5278796,
       "entry_name": "Datu256",
-      "event_total": 59,
-      "last_rank": 17,
+      "event_total": 0,
+      "last_rank": 16,
       "player_name": "Dennis Batabazi",
       "rank": 16,
       "rank_sort": 16,
@@ -225,8 +225,8 @@
       "club_badge_src": null,
       "entry": 7794335,
       "entry_name": "bogy.com",
-      "event_total": 39,
-      "last_rank": 18,
+      "event_total": 0,
+      "last_rank": 17,
       "player_name": "HARUNA BOGGY",
       "rank": 17,
       "rank_sort": 17,
@@ -236,8 +236,8 @@
       "club_badge_src": null,
       "entry": 6661830,
       "entry_name": "The blues#TZT2",
-      "event_total": 19,
-      "last_rank": 16,
+      "event_total": 0,
+      "last_rank": 18,
       "player_name": "JONATHAN KIBBS",
       "rank": 18,
       "rank_sort": 18,
@@ -247,7 +247,7 @@
       "club_badge_src": null,
       "entry": 6773598,
       "entry_name": "Radnički Niš",
-      "event_total": 32,
+      "event_total": 0,
       "last_rank": 19,
       "player_name": "Milan Losic",
       "rank": 19,
@@ -258,7 +258,7 @@
       "club_badge_src": null,
       "entry": 8014708,
       "entry_name": "Red devils",
-      "event_total": 50,
+      "event_total": 0,
       "last_rank": 20,
       "player_name": "Opiyo Melville",
       "rank": 20,
@@ -448,6 +448,21 @@
           "event_transfers": 1,
           "event_transfers_cost": 0,
           "points_on_bench": 1
+        },
+        {
+          "event": 13,
+          "points": 8,
+          "total_points": 679,
+          "rank": 552620,
+          "rank_sort": 558346,
+          "overall_rank": 3138717,
+          "percentile_rank": 5,
+          "overall_rank_percentage": "28",
+          "bank": 50,
+          "value": 1033,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -644,6 +659,21 @@
           "event_transfers": 1,
           "event_transfers_cost": 0,
           "points_on_bench": 15
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 591,
+          "rank": 8609590,
+          "rank_sort": 8811880,
+          "overall_rank": 7265248,
+          "percentile_rank": 80,
+          "overall_rank_percentage": "64",
+          "bank": 14,
+          "value": 1017,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -845,6 +875,21 @@
           "event_transfers": 2,
           "event_transfers_cost": 4,
           "points_on_bench": 2
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 683,
+          "rank": 1467303,
+          "rank_sort": 1799322,
+          "overall_rank": 2942648,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "26",
+          "bank": 59,
+          "value": 1039,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -1041,6 +1086,21 @@
           "event_transfers": 2,
           "event_transfers_cost": 0,
           "points_on_bench": 11
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 683,
+          "rank": 1467303,
+          "rank_sort": 2857902,
+          "overall_rank": 2962163,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "26",
+          "bank": 64,
+          "value": 1026,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -1058,6 +1118,11 @@
           "name": "bboost",
           "time": "2026-10-18T18:50:43.824509Z",
           "event": 8
+        },
+        {
+          "name": "freehit",
+          "time": "2026-11-30T10:37:11.176714Z",
+          "event": 13
         }
       ]
     },
@@ -1242,6 +1307,21 @@
           "event_transfers": 1,
           "event_transfers_cost": 0,
           "points_on_bench": 18
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 749,
+          "rank": 1467303,
+          "rank_sort": 3168147,
+          "overall_rank": 635319,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "6",
+          "bank": 5,
+          "value": 1029,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 3
         }
       ],
       "chips": [
@@ -1443,6 +1523,21 @@
           "event_transfers": 2,
           "event_transfers_cost": 0,
           "points_on_bench": 2
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 573,
+          "rank": 1467303,
+          "rank_sort": 3186140,
+          "overall_rank": 7892958,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "70",
+          "bank": 19,
+          "value": 993,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -1639,6 +1734,21 @@
           "event_transfers": 2,
           "event_transfers_cost": 4,
           "points_on_bench": 1
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 669,
+          "rank": 1467303,
+          "rank_sort": 3552678,
+          "overall_rank": 3624457,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "32",
+          "bank": 9,
+          "value": 1007,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 3
         }
       ],
       "chips": [
@@ -1840,6 +1950,21 @@
           "event_transfers": 1,
           "event_transfers_cost": 0,
           "points_on_bench": 5
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 670,
+          "rank": 8609590,
+          "rank_sort": 9510108,
+          "overall_rank": 3582389,
+          "percentile_rank": 80,
+          "overall_rank_percentage": "32",
+          "bank": 22,
+          "value": 1036,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -2036,6 +2161,21 @@
           "event_transfers": 1,
           "event_transfers_cost": 0,
           "points_on_bench": 5
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 566,
+          "rank": 8609590,
+          "rank_sort": 9604046,
+          "overall_rank": 8115740,
+          "percentile_rank": 80,
+          "overall_rank_percentage": "72",
+          "bank": 9,
+          "value": 989,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -2232,6 +2372,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 20
+        },
+        {
+          "event": 13,
+          "points": 3,
+          "total_points": 589,
+          "rank": 748454,
+          "rank_sort": 864867,
+          "overall_rank": 7331683,
+          "percentile_rank": 10,
+          "overall_rank_percentage": "65",
+          "bank": 23,
+          "value": 1000,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -2433,6 +2588,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 7
+        },
+        {
+          "event": 13,
+          "points": 8,
+          "total_points": 625,
+          "rank": 328080,
+          "rank_sort": 449318,
+          "overall_rank": 5788763,
+          "percentile_rank": 5,
+          "overall_rank_percentage": "51",
+          "bank": 9,
+          "value": 1006,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -2634,6 +2804,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 0
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 604,
+          "rank": 1467303,
+          "rank_sort": 5160946,
+          "overall_rank": 6725680,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "60",
+          "bank": 56,
+          "value": 978,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -2641,6 +2826,11 @@
           "name": "bboost",
           "time": "2026-08-21T15:54:42.858395Z",
           "event": 1
+        },
+        {
+          "name": "wildcard",
+          "time": "2026-12-01T18:19:48.831780Z",
+          "event": 13
         }
       ]
     },
@@ -2822,6 +3012,21 @@
           "overall_rank_percentage": "44",
           "bank": 5,
           "value": 992,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 641,
+          "rank": 1467303,
+          "rank_sort": 5170235,
+          "overall_rank": 4996876,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "44",
+          "bank": 5,
+          "value": 991,
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 0
@@ -3010,6 +3215,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 4
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 542,
+          "rank": 1467303,
+          "rank_sort": 5182065,
+          "overall_rank": 8765823,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "78",
+          "bank": 3,
+          "value": 984,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": []
@@ -3195,6 +3415,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 13
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 694,
+          "rank": 8609590,
+          "rank_sort": 9784656,
+          "overall_rank": 2449522,
+          "percentile_rank": 80,
+          "overall_rank_percentage": "22",
+          "bank": 32,
+          "value": 1009,
+          "event_transfers": 1,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -3396,6 +3631,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 1
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 625,
+          "rank": 10828649,
+          "rank_sort": 11015992,
+          "overall_rank": 5808717,
+          "percentile_rank": 100,
+          "overall_rank_percentage": "51",
+          "bank": 41,
+          "value": 1004,
+          "event_transfers": 3,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
@@ -3586,6 +3836,21 @@
           "value": 1006,
           "event_transfers": 3,
           "event_transfers_cost": 4,
+          "points_on_bench": 0
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 596,
+          "rank": 1467303,
+          "rank_sort": 5249117,
+          "overall_rank": 7066649,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "62",
+          "bank": 10,
+          "value": 1006,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
           "points_on_bench": 0
         }
       ],
@@ -3783,6 +4048,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 2
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 520,
+          "rank": 1467303,
+          "rank_sort": 5256195,
+          "overall_rank": 9228015,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "82",
+          "bank": 65,
+          "value": 989,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": []
@@ -3968,6 +4248,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 11
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 689,
+          "rank": 1467303,
+          "rank_sort": 5287199,
+          "overall_rank": 2685053,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "24",
+          "bank": 15,
+          "value": 1021,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 1
         }
       ],
       "chips": [
@@ -4159,6 +4454,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 2
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 643,
+          "rank": 1467303,
+          "rank_sort": 5330717,
+          "overall_rank": 4897867,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "43",
+          "bank": 0,
+          "value": 1000,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 1
         }
       ],
       "chips": []
@@ -4344,6 +4654,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 2
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 546,
+          "rank": 10828649,
+          "rank_sort": 11040206,
+          "overall_rank": 8672244,
+          "percentile_rank": 100,
+          "overall_rank_percentage": "77",
+          "bank": 78,
+          "value": 1021,
+          "event_transfers": 3,
+          "event_transfers_cost": 0,
+          "points_on_bench": 8
         }
       ],
       "chips": [
@@ -4540,6 +4865,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 0
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 601,
+          "rank": 1467303,
+          "rank_sort": 6061687,
+          "overall_rank": 6852965,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "61",
+          "bank": 50,
+          "value": 990,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": []
@@ -4725,6 +5065,21 @@
           "event_transfers": 0,
           "event_transfers_cost": 0,
           "points_on_bench": 2
+        },
+        {
+          "event": 13,
+          "points": 0,
+          "total_points": 519,
+          "rank": 1467303,
+          "rank_sort": 6091582,
+          "overall_rank": 9264029,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "82",
+          "bank": 0,
+          "value": 983,
+          "event_transfers": 0,
+          "event_transfers_cost": 0,
+          "points_on_bench": 0
         }
       ],
       "chips": [
